@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# WorkBuddy internal
+.workbuddy/
+.playwright-mcp/
+
+# Node (if any tooling added later)
+node_modules/
+npm-debug.log*
